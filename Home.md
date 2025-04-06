@@ -1,6 +1,5 @@
 # 👋 Welcome to the OMGG - Website documentation
 
-Bienvenue sur le wiki du répository [**OMGG - Website**](https://github.com/EnzoGrn/OMGG-Website), le site officiel du studio **OMGG** (One More Good Games).
 Welcome to the wiki of the [**OMGG - Website**](https://github.com/EnzoGrn/OMGG-Website) repository, the official website of the **OMGG** (One More Good Games) studio.
 
 This repository contains the **entire front-end** of the main OMGG website. It is the studio's digital showcase and plays a central role in communicating and showcasing our work.
@@ -32,3 +31,24 @@ The development of the OMGG website is based on a set of modern technologies car
 - **Shadcn UI**: This UI component library offers reusable, accessible and highly customisable elements. Unlike other libraries, Shadcn components are integrated directly into the project, giving you total control over their implementation. In addition, its modular nature ensures that the bundle is lightweight, as only the necessary components are included, optimising application performance.
 
 By combining these technologies, [**OMGG - Website**](https://github.com/EnzoGrn/OMGG-Website) benefits from a solid foundation for delivering an optimal user experience while guaranteeing a clean and maintainable code architecture.
+
+***
+
+## 📊 Comparative study of UI libraries
+
+| **Library** | **Shadcn UI** | **DaisyUI** | **Material UI (MUI)** |
+|--------------|---------------|-------------|-----------------------|
+| **Presentation** | Collection of reusable components integrated directly into the project, built with **Tailwind CSS** and **Radix UI**. | Component library based on **Tailwind CSS**, offering additional utility classes to speed up development. | Complete library of **React** components based on **Google's Material Design** principles. |
+| **Benefits** | - **Total code control**: Components integrated directly into the source code, allowing complete customisation.<br>- **Accessibility**: Designed according to accessibility standards.<br>- **Lightweight**: Only the necessary components are included, optimising performance. | - **Easy to use**: Quick integration with Tailwind CSS thanks to ready-to-use components.<br>- **Customisation**: Easy customisation using **Tailwind CSS** utility classes. | - **Rich components**: Wide range of sophisticated and functional components.<br>- **Extensive community**: Large community and comprehensive documentation for easy support and learning. |
+| **Disadvantages** | - **Manual integration**: Requires manual integration and maintenance of components, which can be time-consuming.<br>- **Young maturity**: Community and resources are still limited due to the newness of the project. | - **Dependency on Tailwind CSS**: Requires an understanding and use of Tailwind CSS, which can be an obstacle for some developers.<br>- **Less direct control**: Components not integrated directly into the source code, limiting advanced customisation. | - **Library weight**: Can significantly increase the size of the bundle due to its rich functionality.<br>- **Complex customisation**: Adapting components to specific needs can be complex due to predefined styles. |
+| **Perfect for** | Projects requiring total control and extensive customisation of components. | Developers looking for rapid integration with Tailwind CSS and ready-to-use components. | Applications requiring a wide range of ready-to-use components and compliance with Material Design guidelines. |
+
+## 📚 Sources
+
+This comparison is based on official documentation and public analyses from specialist blogs and forums:
+
+- [Shadcn UI Documentation](https://ui.shadcn.com/)
+- [DaisyUI Documentation](https://daisyui.com/)
+- [Material UI Documentation](https://mui.com/)
+- Discussions and feedback on [Reddit](https://www.reddit.com/r/reactjs/) and [Stack Overflow](https://stackoverflow.com/)
+- Personal experiments via Next.js + Tailwind projects
