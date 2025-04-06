@@ -1,6 +1,6 @@
 # 🌍 Internationalisation with next-intl
 
-OMGG - Website uses `[next-intl](https://next-intl.dev/)` with the **Next.js 15** App Router to manage several languages. Currently, the supported languages are :
+OMGG - Website uses [next-intl](https://next-intl.dev/) with the **Next.js 15** App Router to manage several languages. Currently, the supported languages are :
 - 🇫🇷 French (`fr`)
 - 🇬🇧 English (`en`)
 
