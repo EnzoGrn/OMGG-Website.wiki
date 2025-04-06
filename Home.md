@@ -52,3 +52,17 @@ This comparison is based on official documentation and public analyses from spec
 - [Material UI Documentation](https://mui.com/)
 - Discussions and feedback on [Reddit](https://www.reddit.com/r/reactjs/) and [Stack Overflow](https://stackoverflow.com/)
 - Personal experiments via Next.js + Tailwind projects
+
+***
+
+## 📘 Going further: Technical documentation
+
+Now that you have a general overview of the OMGG - Website project, let's dive into the technical side.
+
+In the next sections, you'll find in-depth documentation about how the website works under the hood, including:
+
+- 🌍 [Internationalization (i18n)](./Internationalization) – How we manage multiple languages with `next-intl` and how to add a new one
+
+Each topic comes with clear examples, configuration snippets, and best practices used within the project.
+
+👉 **Start here:** [Internationalization guide](./Internationalization)
