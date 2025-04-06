@@ -31,7 +31,7 @@ next.config.ts
 
 ## ⚙️ Configuration
 
-`next.config.ts`
+`next.config.ts`: Enables `next-intl` plugin in Next.js config
 ```ts
 import type { NextConfig }  from "next";
 import createNextIntlPlugin from "next-intl/plugin";
@@ -43,7 +43,7 @@ const nextConfig: NextConfig = {};
 export default withNextIntl(nextConfig);
 ```
 
-`middleware.ts`
+`middleware.ts`: Redirects or handles requests based on locale
 ```ts
 import createMiddleware from "next-intl/middleware";
 
@@ -57,7 +57,7 @@ export const config = {
 };
 ```
 
-`request.ts`
+`request.ts`: Dynamically loads the correct translation file (e.g. `fr.json`)
 ```ts
 import { hasLocale        } from 'next-intl';
 import { getRequestConfig } from 'next-intl/server';
@@ -74,7 +74,7 @@ export default getRequestConfig(async ({ requestLocale }) => {
 });
 ```
 
-`routing.ts`
+`routing.ts`: Locale definitions and default locale
 ```ts
 import {defineRouting} from 'next-intl/routing';
 
@@ -84,7 +84,7 @@ export const routing = defineRouting({
 });
 ```
 
-`navigation.ts`
+`navigation.ts`: Custom hooks and helpers for localized `routing/navigation`
 ```ts
 import { createNavigation } from 'next-intl/navigation';
 import { routing          } from '@/i18n/routing';
@@ -169,10 +169,68 @@ export default function Home({ params }: { params: Promise<{locale: Locale}> })
 
 1. Add the translation file to the `messages/` folder, e.g. `es.json` for Spanish.
 2. Update config in:
-  - `middleware.ts`:
+  - `src/middleware.ts`:
     - → locales: ["en", "fr", "es"]
     - → matcher: add the language `es` to the matcher.
-  - src/i18n/routing.ts → add `es` in the list of locales.
+  - `src/i18n/routing.ts` → add `es` in the list of locales.
 
 (Optional) Create specific routes if needed in `app/[locale]/`.
 Here the `[locale]` allows dynamic route creation with this template system.
+
+***
+
+## 🗣️ How to use translations in components
+
+To use a portion of your translation file (e.g. `fr.json`), you can use the `useTranslations` hook provided by `next-intl`.
+
+### 🧱 JSON structure
+
+Let’s say your `fr.json` looks like this:
+```json
+{
+  "NavbarLinks": {
+    "portfolio": "Portfolio",
+    "omgg": "OMGG",
+    "blog": "Blog",
+    "submit": "Soumettre un jeu"
+  },
+  "Home": {
+    "title": "Bienvenue sur OMGG"
+  }
+}
+```
+
+You can access these values using `useTranslations`.
+
+### ✅ Example: Accessing a section
+
+```tsx
+import { useTranslations } from "next-intl";
+
+export default function Component() {
+  const t = useTranslations('NavbarLinks');
+
+  return (
+    <nav>
+      <ul>
+        <li>{t('portfolio')}</li>
+        <li>{t('omgg')}</li>
+        <li>{t('blog')}</li>
+        <li>{t('submit')}</li>
+      </ul>
+    </nav>
+  );
+}
+```
+
+This will look for `NavbarLinks.portfolio`, `NavbarLinks.omgg`, etc., in the `*.json` file for the current locale.
+
+### 📌 Note
+
+- If you call `useTranslations()` **without any argument**, you can access top-level keys directly:
+```ts
+const t = useTranslations();
+
+t('Home.title'); // Accesses "Bienvenue sur OMGG"
+```
+- It's better to **scope translations by section** for maintainability.
