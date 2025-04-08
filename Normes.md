@@ -421,4 +421,7 @@ This could be a potential cause of the issue or a technical suggestion for resol
 
 ***
 
-👉 **Continue with:** [Internationalization (i18n)](./Internationalization)
+<div align="center">
+  <a href="./">⬅️ Home</a> |
+  <a href="./Internationalization">Internationalization ➡️</a>
+</div>
