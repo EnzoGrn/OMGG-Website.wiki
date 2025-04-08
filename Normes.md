@@ -418,3 +418,7 @@ This could be a potential cause of the issue or a technical suggestion for resol
 - **Platform:** `Windows / macOS / Linux` <!-- Specify the operating system used. -->  
 - **Unity version:** `XXXX.X.XXfX` <!-- Indicate the exact Unity version used. -->  
 ```
+
+Each topic comes with clear examples, configuration snippets, and best practices used within the project.
+
+👉 **Continue with:** [Internationalization (i18n)](./Internationalization)
