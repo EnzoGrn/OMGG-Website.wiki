@@ -7,6 +7,7 @@ This section of the documentation contains reusable components used throughout t
 You’ll find explanations here for how to use core interface components, such as the Navbar, Buttons, Accordions, and more. We’ll guide you through how to configure them using the props and interfaces provided in the project.
 
 - [🌐 Navbar](#-navbar-component)
+- [🦸‍♂️ Hero](#-hero-component)
 
 ***
 
@@ -118,4 +119,90 @@ To render the Navbar, simply use the provided data and component:
 
 ```tsx
 <Navbar logo={logo} menu={menu} submit={submit} />
+```
+
+***
+
+## 🦸‍♂️ Hero Component
+
+The Hero is a key component for your homepage or landing sections. It highlights your main message with a strong heading, a short description, actionable buttons, and a central illustration or image.
+
+### 📸 Preview
+
+![Hero computer preview](https://github.com/user-attachments/assets/6ca46a09-56b1-47b4-b068-3700cfb24bc9)
+![Hero tablet preview](https://github.com/user-attachments/assets/ae40841e-5df8-4478-ae3b-68dd17464717)
+
+### ⚙️ Setup
+
+The Hero component is configured via the `HeroProps` interface, which includes several key fields:
+
+```ts
+export interface HeroProps {
+  badge?: string;
+
+  heading    : string;
+  description: string;
+
+  buttons?: {
+    primary?: {
+      text: string;
+      url: string;
+    };
+
+    secondary?: {
+      text: string;
+      url: string;
+    };
+  };
+
+  image: {
+    src: string;
+    alt: string;
+  };
+}
+```
+
+Let’s break this down:
+- `badge`: *(optional)* a small label shown above the heading (e.g., "New", "Coming soon").
+- `heading`: A sub-title like text to introduce the `description`.
+- `description`: A bold, large concise text to grab attention.
+- `buttons`: *(optional)* includes `primary` and/or `secondary` buttons with a `text` and a `url`.
+- `image`: The visual element on the side — either a logo, illustration, or product image.
+
+---
+
+### 🎯 Example Configuration
+
+```ts
+const hero: HeroProps = {
+  badge: "Beta Access",
+  heading: "OMGG transforms board games into digital experiences, making them more accessible and connected than ever.",
+  description: "Level Up Your Game Night",
+
+  buttons: {
+    primary: {
+      text: "Try It Now",
+      url: "/signup"
+    },
+    secondary: {
+      text: "How It Works",
+      url: "/about"
+    }
+  },
+
+  image: {
+    src: "./OMGG/Logo/Logo_SideFullText_Big.svg",
+    alt: "OMGG Full Logo"
+  }
+};
+```
+
+![Hero example preview](https://github.com/user-attachments/assets/0316f141-4a5e-4551-bb40-179c179ee8d5)
+
+---
+
+### 🧪 Rendering the Hero
+
+```tsx
+<Hero badge={hero.badge} heading={hero.description} description={hero.heading} image={hero.image} buttons={hero.buttons} />
 ```
