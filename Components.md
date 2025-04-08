@@ -135,6 +135,7 @@ To render the Navbar, simply use the provided data and component:
 ## 🦸‍♂️ Hero Component
 
 The Hero is a key component for your homepage or landing sections. It highlights your main message with a strong heading, a short description, actionable buttons, and a central illustration or image.
+But it can also be used, for a big section with on the left some text and on the right some illustration.
 
 ### 📸 Preview
 
@@ -146,11 +147,16 @@ The Hero is a key component for your homepage or landing sections. It highlights
 The Hero component is configured via the `HeroProps` interface, which includes several key fields:
 
 ```ts
+interface Text {
+  text: string;
+  size: TextEnum;
+  className?: string;
+};
+
 export interface HeroProps {
   badge?: string;
 
-  heading    : string;
-  description: string;
+  text: Text[];
 
   buttons?: {
     primary?: {
@@ -167,16 +173,19 @@ export interface HeroProps {
   image: {
     src: string;
     alt: string;
+    className?: string;
   };
+
+  className?: string;
 }
 ```
 
 Let’s break this down:
 - `badge`: *(optional)* a small label shown above the heading (e.g., "New", "Coming soon").
-- `heading`: A sub-title like text to introduce the `description`.
-- `description`: A bold, large concise text to grab attention.
+- `text`: List of all text (title, description...), of the Hero component.
 - `buttons`: *(optional)* includes `primary` and/or `secondary` buttons with a `text` and a `url`.
 - `image`: The visual element on the side — either a logo, illustration, or product image.
+- `className`: For add more custom css rules to the Hero component.
 
 ---
 
@@ -185,8 +194,15 @@ Let’s break this down:
 ```ts
 const hero: HeroProps = {
   badge: "Beta Access",
-  heading: "OMGG transforms board games into digital experiences, making them more accessible and connected than ever.",
-  description: "Level Up Your Game Night",
+
+  text: [{
+      text: "Level Up Your Game Night",
+      size: TextEnum.H1, className: "my-6"
+    },
+    {
+      text: "OMGG transforms board games into digital experiences, making them more accessible and connected than ever.",
+      size: TextEnum.H2, className: "mb-6"
+  }]
 
   buttons: {
     primary: {
@@ -201,19 +217,22 @@ const hero: HeroProps = {
 
   image: {
     src: "./OMGG/Logo/Logo_SideFullText_Big.svg",
-    alt: "OMGG Full Logo"
+    alt: "OMGG Full Logo",
+    className: "max-h-96"
   }
+
+  className: "bg-gradient-to-br from-[var(--primary)] to-[var(--detail)] min-h-[660px] lg:min-h-[690px]"
 };
 ```
 
-![Hero example preview](https://github.com/user-attachments/assets/0316f141-4a5e-4551-bb40-179c179ee8d5)
+![Hero example preview](https://github.com/user-attachments/assets/db11d67f-8ab3-45f6-80b5-706aee75f38f)
 
 ---
 
 ### 🧪 Rendering the Hero
 
 ```tsx
-<Hero badge={hero.badge} heading={hero.description} description={hero.heading} image={hero.image} buttons={hero.buttons} />
+<Hero badge={hero.badge} text={hero.text} image={hero.image} buttons={hero.buttons} className={hero.className} />
 ```
 
 <div align="center">
