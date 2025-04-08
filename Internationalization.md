@@ -235,4 +235,6 @@ t('Home.title'); // Accesses "Bienvenue sur OMGG"
 ```
 - It's better to **scope translations by section** for maintainability.
 
+***
+
 👉 **Continue with:** [Components](./Components)
