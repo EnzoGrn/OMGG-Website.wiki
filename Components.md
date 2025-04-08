@@ -6,10 +6,12 @@ This section of the documentation contains reusable components used throughout t
 
 You’ll find explanations here for how to use core interface components, such as the Navbar, Buttons, Accordions, and more. We’ll guide you through how to configure them using the props and interfaces provided in the project.
 
-- [🌐 Navbar](#-navbar-component)
-- [Hero](#hero-component)
+- [🌐 Navbar](#navbar-component)
+- [🦸‍♂️ Hero](#hero-component)
 
 ***
+
+<a name="navbar-component" />
 
 ## 🌐 Navbar Component
 
@@ -122,6 +124,8 @@ To render the Navbar, simply use the provided data and component:
 ```
 
 ***
+
+<a name="hero-component" />
 
 ## 🦸‍♂️ Hero Component
 
