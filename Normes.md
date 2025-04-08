@@ -419,6 +419,6 @@ This could be a potential cause of the issue or a technical suggestion for resol
 - **Unity version:** `XXXX.X.XXfX` <!-- Indicate the exact Unity version used. -->  
 ```
 
-Each topic comes with clear examples, configuration snippets, and best practices used within the project.
+***
 
 👉 **Continue with:** [Internationalization (i18n)](./Internationalization)
