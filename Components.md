@@ -1,0 +1,119 @@
+# 🧩 Components
+
+This section of the documentation contains reusable components used throughout the OMGG website. Each component is designed to be modular, customizable, and internationalization-ready.
+
+## 📌 Purpose
+
+You’ll find explanations here for how to use core interface components, such as the Navbar, Buttons, Accordions, and more. We’ll guide you through how to configure them using the props and interfaces provided in the project.
+
+***
+
+## 🌐 Navbar Component
+
+The Navbar is a key component at the top of every page. It provides branding (via a logo), a structured menu, and optionally, a submit button for featured actions.
+
+### 📸 Preview
+
+![Navbar computer preview](https://github.com/user-attachments/assets/39661c8b-db1d-4eb9-a64d-16a4edff6493)
+![Navbar phone preview](https://github.com/user-attachments/assets/487c4b28-2630-4cca-883f-17e46de71be1)
+
+### ⚙️ Setup
+
+The Navbar component is configured via the `NavbarProps` interface, which includes three main elements:
+
+```ts
+export interface NavbarProps {
+  logo?: LogoProps;
+  menu?: MenuItem[];
+  submit?: {
+    title: string;
+    url: string;
+  };
+}
+```
+
+Let’s break this down:
+- `logo`: An object with the image `src`, the `alt` text, and the `url` to redirect to on clicking.
+- `menu`: An array of menu items, with optional nested dropdowns (accordions).
+- `submit`: An optional call-to-action button with a title and destination URL.
+
+### 🧱 Logo Configuration
+
+```ts
+export interface LogoProps {
+  url: string;
+  src: string;
+  alt: string;
+}
+```
+
+**Example:**
+
+```ts
+const logo = {
+  url: "/",
+  src: "./OMGG/Logo/Logo_SideText_Big.svg",
+  alt: "OMGG Logo"
+};
+```
+
+![OMGG Logo](https://github.com/user-attachments/assets/73855895-152e-4852-b1a7-fc3944eaa61e)
+
+### 📋 Menu Configuration
+
+```ts
+export interface MenuItem {
+  title: string;
+  url: string;
+  description?: string;
+  icon?: React.ReactNode;
+  items?: MenuItem[];
+}
+```
+
+The menu can support dropdowns (accordion-style). Each `MenuItem` can optionally include:
+- `description`: for extra context (on Accordion & NavigationMenuContent)
+- `icon`: a visual element (on Accordion & NavigationMenuContent)
+- `items`: nested submenus (on Accordion & NavigationMenuContent)
+
+**Example:**
+
+```ts
+const menu = [{
+  title: "OMGG",
+  url: "/",
+  items: [{
+    title: "Careers",
+    description: "Discover our job offers and join us",
+    icon: <Sunset className="size-5 shrink-0" />,
+    url: "/careers",
+  }
+]}];
+```
+
+<p float="left>
+  <img src="https://github.com/user-attachments/assets/1dfe0d04-e040-4cc7-93e9-58e09d4da7f9" width="300" />
+
+  <img src="https://github.com/user-attachments/assets/d2cea136-33d0-4f28-9176-f73a29702270" width="300" />
+</p>
+
+### ✅ Submit Button
+
+The optional submit button is defined like so:
+
+```ts
+const submit = {
+  title: "Submit a Game",
+  url: "/submit"
+};
+```
+
+It usually appears on the right side of the Navbar (_Computer view_) or on the bottom of the navbar (_Mobile & Tablet view_) and can be used to encourage user action.
+
+### 🧪 Rendering the Navbar
+
+To render the Navbar, simply use the provided data and component:
+
+```tsx
+<Navbar logo={logo} menu={menu} submit={submit} />
+```
