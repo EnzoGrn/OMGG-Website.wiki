@@ -8,6 +8,7 @@ You’ll find explanations here for how to use core interface components, such a
 
 - [🌐 Navbar](#navbar-component)
 - [🦸‍♂️ Hero](#hero-component)
+- [💬 Testimonial](#testimonial-component)
 
 ***
 
@@ -236,5 +237,77 @@ const hero: HeroProps = {
 ```
 
 <div align="center">
-  <a href="#navbar-component">⬅️ Navbar Component</a>
+  <a href="#navbar-component">⬅️ Navbar Component</a> |
+  <a href="#navbar-component">Testimonial Component ➡️</a>
+</div>
+
+***
+
+<a name="testimonial-component" />
+
+## 💬 Testimonial Component
+
+The **Testimonial** component is used to highlight quotes, reviews, or feedback from users or partners. It's perfect for building trust and showcasing social proof across the website.
+
+### 📸 Preview
+
+![image](https://github.com/user-attachments/assets/2c95fc90-e0b4-4439-a252-39e7a8d63e9d)
+
+### ⚙️ Setup
+
+The Testimonial component is rendered using a list of structured objects that follow the `TestimonialProps` format:
+
+```ts
+export interface TestimonialProps {
+  id: string;
+  text: string;
+  name: string;
+  role: string;
+  avatar: string;
+}
+```
+
+Let’s break it down:
+- `id`: A unique identifier for each testimonial (used for keys).
+- `text`: The actual testimonial content.
+- `name`: The full name of the person.
+- `role`: Their position and company.
+- `avatar`: A profile image (URL string).
+
+### 🎯 Example Configuration
+
+```ts
+const testimonials: TestimonialProps[] = [{
+    id: "testimonial-1",
+    text: "Lorem ipsum dolor sit amet consectetur adipisicing elit. Elig doloremque mollitia fugiat omnis! Porro facilis quo animi consequatur. Explicabo.",
+    name: "Customer Name",
+    role: "Position at Company",
+    avatar: "https://shadcnblocks.com/images/block/avatar-1.webp",
+  },
+  {
+    id: "testimonial-2",
+    text: "Lorem ipsum dolor sit amet consectetur adipisicing elit. Elig doloremque mollitia fugiat omnis! Porro facilis quo animi consequatur. Explicabo.",
+    name: "Customer Name",
+    role: "Position at Company",
+    avatar: "https://shadcnblocks.com/images/block/avatar-2.webp",
+  },
+  {
+    id: "testimonial-3",
+    text: "Lorem ipsum dolor sit amet consectetur adipisicing elit. Elig doloremque mollitia fugiat omnis! Porro facilis quo animi consequatur. Explicabo.",
+    name: "Customer Name",
+    role: "Position at Company",
+    avatar: "https://shadcnblocks.com/images/block/avatar-3.webp",
+}];
+```
+
+Know that this list can't be given to the `Testimonial` component like that, he need to be get by a **Provider** or an **api**.
+
+### 🧪 Rendering the Testimonial
+
+```tsx
+<Testimonial />
+```
+
+<div align="center">
+  <a href="#hero-component">⬅️ Hero Component</a>
 </div>
