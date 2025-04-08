@@ -237,4 +237,7 @@ t('Home.title'); // Accesses "Bienvenue sur OMGG"
 
 ***
 
-👉 **Continue with:** [Components](./Components)
+<div align="center">
+  <a href="./Normes">⬅️ Normes</a> |
+  <a href="./Components">Components ➡️</a>
+</div>
