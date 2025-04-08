@@ -67,4 +67,6 @@ In the next sections, you'll find in-depth documentation about how the website w
 
 Each topic comes with clear examples, configuration snippets, and best practices used within the project.
 
-👉 **Start here:** [Github Normes](./Normes)
+<div align="center">
+  <a href="./Normes">Normes ➡️</a>
+</div>
