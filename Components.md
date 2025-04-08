@@ -123,6 +123,11 @@ To render the Navbar, simply use the provided data and component:
 <Navbar logo={logo} menu={menu} submit={submit} />
 ```
 
+<div align="center">
+  <a href="./Internationalization">⬅️ Internationalization</a> |
+  <a href="#hero-component">Hero Component ➡️</a>
+</div>
+
 ***
 
 <a name="hero-component" />
@@ -210,3 +215,7 @@ const hero: HeroProps = {
 ```tsx
 <Hero badge={hero.badge} heading={hero.description} description={hero.heading} image={hero.image} buttons={hero.buttons} />
 ```
+
+<div align="center">
+  <a href="#navbar-component">⬅️ Navbar Component</a>
+</div>
