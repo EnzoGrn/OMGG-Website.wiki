@@ -171,6 +171,8 @@ import { OMGGNavbar } from "@/components/OMGG/navbar";
 
 A custom Footer component for OMGG pages, aligned with brand identity and color scheme.
 
+![OMGG Footer](https://github.com/user-attachments/assets/91ccd045-2428-42ec-8911-0ec9bc6b49a0)
+
 ### 🧩 Key Features:
 
 - Contains site-wide footer links (e.g. Privacy, Terms, Contact).
