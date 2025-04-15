@@ -21,7 +21,7 @@ components/
 
 You’ll find explanations here for how to use core interface components, such as the Navbar, Buttons, Accordions, and more. We’ll guide you through how to configure them using the props and interfaces provided in the project.
 
-### 🎨 1. [Shadcn](https://github.com/EnzoGrn/OMGG-Website/wiki/Components/#shadcn)
+### 🎨 1. [Shadcn](https://github.com/EnzoGrn/OMGG-Website/wiki/Components/shadcn-component)
 
 UI components directly sourced from [shadcn/ui](https://ui.shadcn.com/docs), used for building accessible and well-designed interfaces.
 All components are found in the `ui/` folder.
@@ -29,20 +29,20 @@ Can be customized using Tailwind CSS.
 
 Examples: _Button_, _Input_, _Tooltip_, _Dialog_, _Accordion_, _etc_.
 
-### 🧩 2. [OMGG](https://github.com/EnzoGrn/OMGG-Website/wiki/Components/#omgg)
+### 🧩 2. [OMGG](https://github.com/EnzoGrn/OMGG-Website/wiki/Components/omgg-component)
 
 Custom and project-specific components for the OMGG platform.
 Found in the `OMGG/` folder.
 Often extend or modify components from other folders (e.g., custom `Navbar` version).
 Include logos, branding blocks, or logic-tied components.
 
-### 🚀 3. [Animator](https://github.com/EnzoGrn/OMGG-Website/wiki/Components/#animator)
+### 🚀 3. [Animator](https://github.com/EnzoGrn/OMGG-Website/wiki/Components/animator-component)
 
 Animated components built with [Framer Motion](https://motion.dev/docs/react-motion-component).
 Found in the `Animator/` folder.
 Include animation utilities and reusable motion-enhanced components.
 
-### 🧱 4. [Components](https://github.com/EnzoGrn/OMGG-Website/wiki/Components/#components)
+### 🧱 4. [Components](https://github.com/EnzoGrn/OMGG-Website/wiki/Components/components-component)
 
 Reusable components used across the OMGG site.
 Sub-sections include:
@@ -57,7 +57,7 @@ Sub-sections include:
 Shadcn
 </summary>
 
-<a name="#shadcn" />
+<a name="shadcn-component" />
 
 </details>
 
@@ -66,7 +66,7 @@ Shadcn
 OMGG
 </summary>
 
-<a name="#omgg" />
+<a name="omgg-component" />
 
 </details>
 
@@ -75,7 +75,7 @@ OMGG
 Animator
 </summary>
 
-<a name="#animator" />
+<a name="animator-component" />
 
 </details>
 
@@ -84,7 +84,7 @@ Animator
 Components
 </summary>
 
-<a name="#components" />
+<a name="components-component" />
 <a name="navbar-component" />
 
 ## 🌐 Navbar Component
