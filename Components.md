@@ -10,6 +10,18 @@ You’ll find explanations here for how to use core interface components, such a
 - [🦸‍♂️ Hero](#hero-component)
 - [💬 Testimonial](#testimonial-component)
 
+## 📁 Components structure
+
+```
+components/
+  ├─ OMGG/
+  ├─ Animator/
+  ├─ [components] // Any components
+  └─ ui/
+```
+
+`ui/` refers to the download component of [shadcn](https://ui.shadcn.com/docs).
+
 ***
 
 <a name="navbar-component" />
