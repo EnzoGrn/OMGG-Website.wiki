@@ -29,20 +29,20 @@ Can be customized using Tailwind CSS.
 
 Examples: _Button_, _Input_, _Tooltip_, _Dialog_, _Accordion_, _etc_.
 
-### 🧩 2. OMGG
+### 🧩 2. [OMGG](https://github.com/EnzoGrn/OMGG-Website/wiki/Components/#omgg)
 
 Custom and project-specific components for the OMGG platform.
 Found in the `OMGG/` folder.
 Often extend or modify components from other folders (e.g., custom `Navbar` version).
 Include logos, branding blocks, or logic-tied components.
 
-### 🚀 3. Animator
+### 🚀 3. [Animator](https://github.com/EnzoGrn/OMGG-Website/wiki/Components/#animator)
 
 Animated components built with [Framer Motion](https://motion.dev/docs/react-motion-component).
 Found in the `Animator/` folder.
 Include animation utilities and reusable motion-enhanced components.
 
-### 🧱 4. Components
+### 🧱 4. [Components](https://github.com/EnzoGrn/OMGG-Website/wiki/Components/#components)
 
 Reusable components used across the OMGG site.
 Sub-sections include:
@@ -56,18 +56,27 @@ Sub-sections include:
 <summary>
 Shadcn
 </summary>
+
+<a name="shadcn" />
+
 </details>
 
 <details>
 <summary>
 OMGG
 </summary>
+
+<a name="omgg" />
+
 </details>
 
 <details>
 <summary>
 Animator
 </summary>
+
+<a name="animator" />
+
 </details>
 
 <details>
@@ -75,6 +84,7 @@ Animator
 Components
 </summary>
 
+<a name="components" />
 <a name="navbar-component" />
 
 ## 🌐 Navbar Component
