@@ -120,6 +120,11 @@ This will generate the file in `components/ui/` with the project's Tailwind them
 
 # 🧩 2. OMGG
 
+<div align="center">
+  <a href="#-1-shadcn-1">⬅️ Shadcn</a> |
+  <a href="#-3-animator-1">Animator ➡️</a>
+</div>
+
 # 🚀 3. Animator
 
 <a name="fadeinwhenvisible-component" />
