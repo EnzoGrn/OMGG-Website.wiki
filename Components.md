@@ -122,6 +122,52 @@ This will generate the file in `components/ui/` with the project's Tailwind them
 
 # 🚀 3. Animator
 
+<a name="fadeinwhenvisible-component" />
+
+## 🎞️ `FadeInWhenVisible` - Appearance animation
+
+This component adds a fluid animation (fade + slide up) to any React element when it enters the user's field of vision.
+
+> 💡 Based on `framer-motion` and `react-intersection-observer`.
+
+### ✅ Use
+
+```tsx
+<FadeInWhenVisible>
+  <div className="size-24 bg-red-500" />
+</FadeInWhenVisible>
+```
+
+The child element (`<div />` here) will be animated once when it becomes visible at 20% in the viewport (`threshold: 0.2`), with a "fade + slide up" type animation.
+
+### ⚙️ Props
+
+| Name | Type | By default | Description |
+|------|------|------------|-------------|
+| `children` | `React.ReactNode` | - | Content to be animated. Can be a component or a JSX block. |
+| `delay` | `number` | `0` | Delay (in seconds) before the animation starts. |
+
+### 📦 Internal operation
+
+- **Intersection Observer** (`useInView`): observes the entry into the viewport.
+- **Animation** (`useAnimation`): controls the initial state (`opacity: 0, y: 30`) to a visible state (`opacity: 1, y: 0`).
+- The animation is **played only once** using `triggerOnce: true`.
+
+### 🧪 Example with delay
+
+```tsx
+<FadeInWhenVisible delay={0.3}>
+  <div className="size-24 bg-red-500" />
+</FadeInWhenVisible>
+```
+
+This adds a 0.3s delay to the animation. Ideal for **linking several elements together to create a waterfall effect**.
+
+<div align="center">
+  <a href="#-2-omgg-1">⬅️ OMGG</a> |
+  <a href="#-4-components-1">Components ➡️</a>
+</div>
+
 # 🧱 4. Components
 
 <a name="navbar-component" />
