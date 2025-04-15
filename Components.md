@@ -37,8 +37,8 @@ Often extend or modify components from other folders (e.g., custom `Navbar` vers
 Include logos, branding blocks, or logic-tied components.
 
 Sub-sections include:
-- [🌐 OMGGNavbar](https://github.com/EnzoGrn/OMGG-Website/wiki/Components/_edit#omggnavbar-component) - A top-of-page menu with all OMGG's navigable pages.
-- [🧱 OMGGFooter](https://github.com/EnzoGrn/OMGG-Website/wiki/Components/_edit#omggfooter-component) - A bottom-of-page menu with all OMGG's navigable pages.
+- [🌐 OMGGNavbar](https://github.com/EnzoGrn/OMGG-Website/wiki/Components/#omggnavbar-component) - A top-of-page menu with all OMGG's navigable pages.
+- [🧱 OMGGFooter](https://github.com/EnzoGrn/OMGG-Website/wiki/Components/#omggfooter-component) - A bottom-of-page menu with all OMGG's navigable pages.
 
 ### 🚀 3. [Animator](https://github.com/EnzoGrn/OMGG-Website/wiki/Components/#-3-animator-1)
 
@@ -47,16 +47,16 @@ Found in the `Animator/` folder.
 Include animation utilities and reusable motion-enhanced components.
 
 Sub-sections include:
-- [🎞️ FadeIn](https://github.com/EnzoGrn/OMGG-Website/wiki/Components/_edit#fadeinwhenvisible-component) — An appearance animation.
+- [🎞️ FadeIn](https://github.com/EnzoGrn/OMGG-Website/wiki/Components/#fadeinwhenvisible-component) — An appearance animation.
 
 ### 🧱 4. [Components](https://github.com/EnzoGrn/OMGG-Website/wiki/Components/#-4-components-1)
 
 Reusable components used across the OMGG site.
 
 Sub-sections include:
-- [🌐 Navbar](https://github.com/EnzoGrn/OMGG-Website/wiki/Components/_edit#navbar-component) — A top-of-page menu with optional CTA button.
-- [🦸‍♂️ Hero](https://github.com/EnzoGrn/OMGG-Website/wiki/Components/_edit#hero-component) — A featured section to highlight your brand message.
-- [💬 Testimonial](https://github.com/EnzoGrn/OMGG-Website/wiki/Components/_edit#testimonial-component) — Showcasing user or partner quotes.
+- [🌐 Navbar](https://github.com/EnzoGrn/OMGG-Website/wiki/Components/#navbar-component) — A top-of-page menu with optional CTA button.
+- [🦸‍♂️ Hero](https://github.com/EnzoGrn/OMGG-Website/wiki/Components/#hero-component) — A featured section to highlight your brand message.
+- [💬 Testimonial](https://github.com/EnzoGrn/OMGG-Website/wiki/Components/#testimonial-component) — Showcasing user or partner quotes.
 
 ***
 
