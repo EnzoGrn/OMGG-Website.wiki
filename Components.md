@@ -128,7 +128,35 @@ This will generate the file in `components/ui/` with the project's Tailwind them
 
 # 🧩 2. OMGG
 
+Custom and project-specific components designed specifically for the OMGG platform.
+Found in the `components/OMGG/` folder.
+
+They often extend or customize base components (like `Navbar`, `Footer`, etc.) to match OMGG's branding, layout requirements, or navigation structure.
+
 <a name="omggnavbar-component" />
+
+## 🌐 OMGGNavbar
+
+A branded version of the `Navbar` component for OMGG, tailored with specific menu items, CTA button, and logo configuration.
+
+### 🧩 Key Features:
+
+- Pre-filled `menu`, `submit`, and `logo` props for easy import and use across the platform.
+- Can be reused in all public-facing pages to ensure consistent branding.
+
+```ts
+import { OMGGNavbar } from "@/components/OMGG/navbar";
+```
+
+```tsx
+<OMGGNavbar />
+```
+
+### 📦 What's inside:
+
+- `OMGGNavbarValues` (constants) used as default props.
+- Dynamic support for translations (via `next-intl`).
+- Mobile-friendly and accessible.
 
 <div align="center">
   <a href="#-1-shadcn-1">⬅️ Shadcn</a> |
@@ -136,6 +164,30 @@ This will generate the file in `components/ui/` with the project's Tailwind them
 </div>
 
 <a name="omggfooter-component" />
+
+## 🧱 OMGGFooter
+
+A custom Footer component for OMGG pages, aligned with brand identity and color scheme.
+
+### 🧩 Key Features:
+
+- Contains site-wide footer links (e.g. Privacy, Terms, Contact).
+- Easy to update and localize using shared config files.
+
+```ts
+import { OMGGFooter } from "@/components/OMGG/footer";
+```
+
+```tsx
+<OMGGFooter />
+```
+
+### 📦 What's inside:
+
+- `OMGGFooterValues` (constants) for all labels and links.
+- Built to match the tone and style of the rest of the site.
+
+> ℹ️ *Both components are optimized for internationalization (next-intl) and reusability, and are meant to be used only on OMGG-specific pages.*
 
 <div align="center">
   <a href="#omggnavbar-component">⬅️ OMGG Navbar</a> |
