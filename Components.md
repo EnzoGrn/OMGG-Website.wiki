@@ -2,14 +2,6 @@
 
 This section of the documentation contains reusable components used throughout the OMGG website. Each component is designed to be modular, customizable, and internationalization-ready.
 
-## 📌 Purpose
-
-You’ll find explanations here for how to use core interface components, such as the Navbar, Buttons, Accordions, and more. We’ll guide you through how to configure them using the props and interfaces provided in the project.
-
-- [🌐 Navbar](#navbar-component)
-- [🦸‍♂️ Hero](#hero-component)
-- [💬 Testimonial](#testimonial-component)
-
 ## 📁 Components structure
 
 ```
@@ -24,6 +16,14 @@ components/
 - `Animator` refers to the component using animation via [framer-motion](https://motion.dev/docs/react-motion-component).
 - `[components]` refers to all folders and components on the site. (**Important!** there is no [components] folder, it's a name to specify all the other folders in the architecture).
 - `ui/` refers to the download component of [shadcn](https://ui.shadcn.com/docs).
+
+## 📌 Purpose
+
+You’ll find explanations here for how to use core interface components, such as the Navbar, Buttons, Accordions, and more. We’ll guide you through how to configure them using the props and interfaces provided in the project.
+
+- [🌐 Navbar](#navbar-component)
+- [🦸‍♂️ Hero](#hero-component)
+- [💬 Testimonial](#testimonial-component)
 
 ***
 
