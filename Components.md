@@ -128,8 +128,17 @@ This will generate the file in `components/ui/` with the project's Tailwind them
 
 # 🧩 2. OMGG
 
+<a name="omggnavbar-component" />
+
 <div align="center">
   <a href="#-1-shadcn-1">⬅️ Shadcn</a> |
+  <a href="#omggfooter-component">OMGG Footer ➡️</a>
+</div>
+
+<a name="omggfooter-component" />
+
+<div align="center">
+  <a href="#omggnavbar-component">⬅️ OMGG Navbar</a> |
   <a href="#-3-animator-1">Animator ➡️</a>
 </div>
 
