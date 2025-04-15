@@ -21,7 +21,7 @@ components/
 
 You’ll find explanations here for how to use core interface components, such as the Navbar, Buttons, Accordions, and more. We’ll guide you through how to configure them using the props and interfaces provided in the project.
 
-### 🎨 1. Shadcn
+### 🎨 1. [Shadcn](https://github.com/EnzoGrn/OMGG-Website/wiki/Components/#shadcn)
 
 UI components directly sourced from [shadcn/ui](https://ui.shadcn.com/docs), used for building accessible and well-designed interfaces.
 All components are found in the `ui/` folder.
