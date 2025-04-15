@@ -29,6 +29,7 @@ You’ll find explanations here for how to use core interface components, such a
 
 <a name="navbar-component" />
 
+<details>
 ## 🌐 Navbar Component
 
 The Navbar is a key component at the top of every page. It provides branding (via a logo), a structured menu, and optionally, a submit button for featured actions.
@@ -117,6 +118,7 @@ const menu = [{
 
   <img src="https://github.com/user-attachments/assets/d2cea136-33d0-4f28-9176-f73a29702270" width="300" />
 </p>
+</details>
 
 ### ✅ Submit Button
 
