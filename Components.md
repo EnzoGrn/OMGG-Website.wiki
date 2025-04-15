@@ -54,6 +54,14 @@ Sub-sections include:
 
 # 🎨 1. Shadcn
 
+**Shadcn UI** is an open-source React component library built on **Radix UI** and styled with **Tailwind CSS**. It is used in the OMGG project to create elegant, accessible and consistent interfaces quickly.
+
+All the Shadcn components we use are stored in the `components/ui/` folder.
+
+### 📚 Official documentation
+For more information, advanced customisation and component updates:
+👉 https://ui.shadcn.com/docs
+
 # 🧩 2. OMGG
 
 # 🚀 3. Animator
