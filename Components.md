@@ -30,7 +30,9 @@ You’ll find explanations here for how to use core interface components, such a
 <a name="navbar-component" />
 
 <details>
+<summary>
 ## 🌐 Navbar Component
+</summary>
 
 The Navbar is a key component at the top of every page. It provides branding (via a logo), a structured menu, and optionally, a submit button for featured actions.
 
