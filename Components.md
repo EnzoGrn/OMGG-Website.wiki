@@ -52,37 +52,11 @@ Sub-sections include:
 
 ***
 
-<details>
-<summary>
-Shadcn
-</summary>
-
 # 🎨 Shadcn
-
-</details>
-
-<details>
-<summary>
-OMGG
-</summary>
 
 # 🧩 OMGG
 
-</details>
-
-<details>
-<summary>
-Animator
-</summary>
-
 # 🚀 Animator
-
-</details>
-
-<details>
-<summary>
-Components
-</summary>
 
 # 🧱 Components
 
@@ -385,5 +359,3 @@ Know that this list can't be given to the `Testimonial` component like that, he 
 <div align="center">
   <a href="#hero-component">⬅️ Hero Component</a>
 </div>
-
-</details>
