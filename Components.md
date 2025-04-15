@@ -64,7 +64,7 @@ For more information, advanced customisation and component updates:
 
 ### ⚙️ Use
 
-Each component can be imported directly from the `components/ui` folder. For example:
+Each component can be imported directly from the `components/ui/` folder. For example:
 
 ```tsx
 import { Button } from "@/components/ui/button";
