@@ -49,7 +49,6 @@ Animator
 <summary>
 Components
 </summary>
-</details>
 
 <a name="navbar-component" />
 
@@ -350,3 +349,5 @@ Know that this list can't be given to the `Testimonial` component like that, he 
 <div align="center">
   <a href="#hero-component">⬅️ Hero Component</a>
 </div>
+
+</details>
