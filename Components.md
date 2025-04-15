@@ -59,6 +59,8 @@ Shadcn
 
 <a name="shadcn-component" />
 
+# 🎨 Shadcn
+
 </details>
 
 <details>
@@ -67,6 +69,8 @@ OMGG
 </summary>
 
 <a name="omgg-component" />
+
+# 🧩 OMGG
 
 </details>
 
@@ -77,6 +81,8 @@ Animator
 
 <a name="animator-component" />
 
+# 🚀 Animator
+
 </details>
 
 <details>
@@ -85,6 +91,9 @@ Components
 </summary>
 
 <a name="components-component" />
+
+# 🧱 Components
+
 <a name="navbar-component" />
 
 ## 🌐 Navbar Component
