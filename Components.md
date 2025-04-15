@@ -21,7 +21,7 @@ components/
 ```
 
 - `OMGG/` refers to the OMGG site-specific component and its constants. (i.e. there is a navbar component, and in `OMGG/` we will store a modified version of this navbar for OMGG).
-- `Animator' refers to the component using animation via [framer-motion](https://motion.dev/docs/react-motion-component).
+- `Animator` refers to the component using animation via [framer-motion](https://motion.dev/docs/react-motion-component).
 - `[components]` refers to all folders and components on the site. (**Important!** there is no [components] folder, it's a name to specify all the other folders in the architecture).
 - `ui/` refers to the download component of [shadcn](https://ui.shadcn.com/docs).
 
