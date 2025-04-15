@@ -177,7 +177,7 @@ The child element (`<div />` here) will be animated once when it becomes visible
 This adds a 0.3s delay to the animation. Ideal for **linking several elements together to create a waterfall effect**.
 
 <div align="center">
-  <a href="#-2-omgg-1">⬅️ OMGG</a> |
+  <a href="#omggfooter-component">⬅️ OMGG Footer</a> |
   <a href="#-4-components-1">Components ➡️</a>
 </div>
 
