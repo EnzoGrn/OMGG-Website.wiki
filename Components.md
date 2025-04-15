@@ -95,7 +95,7 @@ Here are a few components commonly used in the project:
 
 > ℹ️ **All components can be extended, modified or combined with others to meet specific interface requirements.**
 
-# 🧩 Simple example
+### 🧩 Simple example
 
 ```tsx
 <Button className="bg-primary text-white hover:bg-primary/80">
@@ -103,7 +103,7 @@ Here are a few components commonly used in the project:
 </Button>
 ```
 
-# 📦 Add a new Shadcn component
+### 📦 Add a new Shadcn component
 
 You can follow the official procedure for adding a component from the Shadcn CLI:
 
