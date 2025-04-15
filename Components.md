@@ -29,7 +29,25 @@ You’ll find explanations here for how to use core interface components, such a
 
 <details>
 <summary>
-1
+Shadcn
+</summary>
+</details>
+
+<details>
+<summary>
+OMGG
+</summary>
+</details>
+
+<details>
+<summary>
+Animator
+</summary>
+</details>
+
+<details>
+<summary>
+Components
 </summary>
 </details>
 
