@@ -52,13 +52,13 @@ Sub-sections include:
 
 ***
 
-# 🎨 Shadcn
+# 🎨 1. Shadcn
 
-# 🧩 OMGG
+# 🧩 2. OMGG
 
-# 🚀 Animator
+# 🚀 3. Animator
 
-# 🧱 Components
+# 🧱 4. Components
 
 <a name="navbar-component" />
 
