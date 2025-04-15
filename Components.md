@@ -139,6 +139,8 @@ They often extend or customize base components (like `Navbar`, `Footer`, etc.) t
 
 A branded version of the `Navbar` component for OMGG, tailored with specific menu items, CTA button, and logo configuration.
 
+![OMGG Navbar](https://github.com/user-attachments/assets/39661c8b-db1d-4eb9-a64d-16a4edff6493)
+
 ### 🧩 Key Features:
 
 - Pre-filled `menu`, `submit`, and `logo` props for easy import and use across the platform.
