@@ -62,6 +62,11 @@ All the Shadcn components we use are stored in the `components/ui/` folder.
 For more information, advanced customisation and component updates:
 👉 https://ui.shadcn.com/docs
 
+<div align="center">
+  <a href="#">⬅️ Components</a> |
+  <a href="#-omgg">OMGG ➡️</a>
+</div>
+
 # 🧩 2. OMGG
 
 # 🚀 3. Animator
