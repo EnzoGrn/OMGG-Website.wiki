@@ -62,6 +62,39 @@ All the Shadcn components we use are stored in the `components/ui/` folder.
 For more information, advanced customisation and component updates:
 👉 https://ui.shadcn.com/docs
 
+### ⚙️ Use
+
+Each component can be imported directly from the `components/ui` folder. For example:
+
+```tsx
+import { Button } from "@/components/ui/button";
+import { Dialog } from "@/components/ui/dialog";
+```
+
+Once imported, the component can be used in any part of the site, using the props provided in the [official documentation](https://ui.shadcn.com/docs).
+
+### 🎨 Customisation
+
+All components can be styled using **Tailwind CSS**. You can:
+- Add your own utility classes (`className`)
+- Extend components as required via composition or `class-variance-authority`
+
+### 🧪 Available components
+
+Here are a few components commonly used in the project:
+
+| Component | Main use |
+|-----------|----------|
+| `Button` | Action buttons in the site |
+| `Input` | Text input fields |
+| `Tooltip` | Explanatory tooltips |
+| `Dialog` | Modal popups |
+| `Accordion` | Nested drop-down menus |
+| `Separator` | Visual separators |
+| `Switch` | Activatable switches |
+
+> ℹ️ **All components can be extended, modified or combined with others to meet specific interface requirements.**
+
 <div align="center">
   <a href="#">⬅️ Components</a> |
   <a href="#-2-omgg-1">OMGG ➡️</a>
