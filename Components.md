@@ -64,7 +64,7 @@ For more information, advanced customisation and component updates:
 
 <div align="center">
   <a href="#">⬅️ Components</a> |
-  <a href="#-omgg">OMGG ➡️</a>
+  <a href="#-2-omgg-1">OMGG ➡️</a>
 </div>
 
 # 🧩 2. OMGG
