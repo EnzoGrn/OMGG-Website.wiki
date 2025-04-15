@@ -21,7 +21,7 @@ components/
 
 You’ll find explanations here for how to use core interface components, such as the Navbar, Buttons, Accordions, and more. We’ll guide you through how to configure them using the props and interfaces provided in the project.
 
-🎨 1. Shadcn
+### 🎨 1. Shadcn
 
 UI components directly sourced from [shadcn/ui](https://ui.shadcn.com/docs), used for building accessible and well-designed interfaces.
 All components are found in the `ui/` folder.
@@ -29,20 +29,20 @@ Can be customized using Tailwind CSS.
 
 Examples: _Button_, _Input_, _Tooltip_, _Dialog_, _Accordion_, _etc_.
 
-🧩 2. OMGG
+### 🧩 2. OMGG
 
 Custom and project-specific components for the OMGG platform.
 Found in the `OMGG/` folder.
 Often extend or modify components from other folders (e.g., custom `Navbar` version).
 Include logos, branding blocks, or logic-tied components.
 
-🚀 3. Animator
+### 🚀 3. Animator
 
 Animated components built with [Framer Motion](https://motion.dev/docs/react-motion-component).
 Found in the `Animator/` folder.
 Include animation utilities and reusable motion-enhanced components.
 
-🧱 4. Components
+### 🧱 4. Components
 
 Reusable components used across the OMGG site.
 Sub-sections include:
