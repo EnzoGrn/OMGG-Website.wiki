@@ -57,7 +57,7 @@ Sub-sections include:
 Shadcn
 </summary>
 
-<a name="shadcn" />
+<a name="#shadcn" />
 
 </details>
 
@@ -66,7 +66,7 @@ Shadcn
 OMGG
 </summary>
 
-<a name="omgg" />
+<a name="#omgg" />
 
 </details>
 
@@ -75,7 +75,7 @@ OMGG
 Animator
 </summary>
 
-<a name="animator" />
+<a name="#animator" />
 
 </details>
 
@@ -84,7 +84,7 @@ Animator
 Components
 </summary>
 
-<a name="components" />
+<a name="#components" />
 <a name="navbar-component" />
 
 ## 🌐 Navbar Component
