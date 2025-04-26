@@ -1,13 +1,13 @@
 > This guide explains how to create your VM, install essential tools (Node.js, Docker, Nginx), generate SSH keys, and configure everything for your projects.
 
 📚 Table of Contents
-- [1. Create Your VM](https://github.com/EnzoGrn/OMGG-Website/wiki/How-to-Set-Up-Your-VM-for-Development/_edit#1-create-your-vm)
-- [2. Install Node.js](https://github.com/EnzoGrn/OMGG-Website/wiki/How-to-Set-Up-Your-VM-for-Development/_edit#2-install-nodejs)
-- [3. Install Docker](https://github.com/EnzoGrn/OMGG-Website/wiki/How-to-Set-Up-Your-VM-for-Development/_edit#3-install-docker)
-- [4. Install Nginx](https://github.com/EnzoGrn/OMGG-Website/wiki/How-to-Set-Up-Your-VM-for-Development/_edit#4-install-nginx)
-- [5. Generate New SSH Keys](https://github.com/EnzoGrn/OMGG-Website/wiki/How-to-Set-Up-Your-VM-for-Development/_edit#5-generate-new-ssh-keys)
-- [6. Configure Project Workflows](https://github.com/EnzoGrn/OMGG-Website/wiki/How-to-Set-Up-Your-VM-for-Development/_edit#6-configure-project-workflows)
-- [Conclusion](https://github.com/EnzoGrn/OMGG-Website/wiki/How-to-Set-Up-Your-VM-for-Development/_edit#conclusion)
+- [1. Create Your VM](https://github.com/EnzoGrn/OMGG-Website/wiki/How-to-Set-Up-Your-VM-for-Development/#1-create-your-vm)
+- [2. Install Node.js](https://github.com/EnzoGrn/OMGG-Website/wiki/How-to-Set-Up-Your-VM-for-Development/#2-install-nodejs)
+- [3. Install Docker](https://github.com/EnzoGrn/OMGG-Website/wiki/How-to-Set-Up-Your-VM-for-Development/#3-install-docker)
+- [4. Install Nginx](https://github.com/EnzoGrn/OMGG-Website/wiki/How-to-Set-Up-Your-VM-for-Development/#4-install-nginx)
+- [5. Generate New SSH Keys](https://github.com/EnzoGrn/OMGG-Website/wiki/How-to-Set-Up-Your-VM-for-Development/#5-generate-new-ssh-keys)
+- [6. Configure Project Workflows](https://github.com/EnzoGrn/OMGG-Website/wiki/How-to-Set-Up-Your-VM-for-Development/#6-configure-project-workflows)
+- [Conclusion](https://github.com/EnzoGrn/OMGG-Website/wiki/How-to-Set-Up-Your-VM-for-Development/#conclusion)
 
 ***
 
