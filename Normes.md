@@ -424,5 +424,5 @@ This could be a potential cause of the issue or a technical suggestion for resol
 
 <div align="center">
   <a href="./">⬅️ Home</a> |
-  <a href="./Internationalization">Internationalization ➡️</a>
+  <a href="./How-to-Set-Up-Your-VM-for-Development">How to Set Up Your VM for Development ➡️</a>
 </div>
