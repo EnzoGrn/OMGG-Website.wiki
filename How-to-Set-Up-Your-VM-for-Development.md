@@ -35,7 +35,7 @@ It allows you to run JavaScript server-side and build fast, scalable application
 
 We recommend using **NVM (Node Version Manager)** to easily install and manage Node.js versions.
 
-Official documentation: [Node.js Downloads](https://nodejs.org/en/download)
+🔗 Official documentation: [Node.js Downloads](https://nodejs.org/en/download)
 
 Install `nvm` and Node.js:
 
@@ -64,7 +64,7 @@ npm -v
 **Docker** is a platform designed to help developers **build, share, and run** applications in containers.
 A container packages an application and all its dependencies, ensuring it runs reliably in different environments.
 
-Official installation guide: [Install Docker Engine on Ubuntu](https://docs.docker.com/engine/install/ubuntu/)
+🔗 Official installation guide: [Install Docker Engine on Ubuntu](https://docs.docker.com/engine/install/ubuntu/)
 
 Follow these commands to install Docker:
 
@@ -134,7 +134,7 @@ You will be asked where to save the key — usually just press Enter to accept t
 
 Then, add the public key to your GitHub account to enable Git commands like git clone, git push, etc., without using your password.
 
-Official GitHub guide: [Adding a new SSH key to your GitHub account](https://docs.github.com/en/authentication/connecting-to-github-with-ssh/adding-a-new-ssh-key-to-your-github-account)
+🔗 Official GitHub guide: [Adding a new SSH key to your GitHub account](https://docs.github.com/en/authentication/connecting-to-github-with-ssh/adding-a-new-ssh-key-to-your-github-account)
 
 ## 6. Configure Project Workflows
 
@@ -146,7 +146,12 @@ Depending on your project’s CI/CD workflows, you may need to provide the follo
 | `SSH_USER` | The **username** for your VM (usually `ubuntu`). |
 | `SSH_PRIVATE_KEY` | The **private SSH key** generated on your VM for GitHub usage. |
 
-# Conclusion
+# 🎯 Conclusion
 
 After completing these steps, your VM will be ready for development, hosting, deployment, and integration with your company’s repositories and CI/CD workflows.
 Take care of your private keys and always follow best security practices!
+
+This documentation explains the **main ideas** behind setting up your VM and preparing it for development and deployment.
+However, if you encounter any questions, issues, or just need assistance:
+
+👉 **Do not hesitate to contact** [@ethan](https://github.com/PharaEthan/) for help!
