@@ -155,3 +155,8 @@ This documentation explains the **main ideas** behind setting up your VM and pre
 However, if you encounter any questions, issues, or just need assistance:
 
 👉 **Do not hesitate to contact** [@ethan](https://github.com/PharaEthan/) for help!
+
+<div align="center">
+  <a href="./Normes">⬅️ Normes</a> |
+  <a href="./Internationalization">Internationalization ➡️</a>
+</div>
