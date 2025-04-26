@@ -62,6 +62,7 @@ Now that you have a general overview of the OMGG - Website project, let's dive i
 In the next sections, you'll find in-depth documentation about how the website works under the hood, including:
 
 - ✍️ [Github Normes](./Normes) - How the company's **Github** environment works.
+- 🖥️ [How to Set Up Your VM for Development](./How-to-Set-Up-Your-VM-for-Development) - How to setup a vm for OMGG.
 - 🌍 [Internationalization (i18n)](./Internationalization) – How we manage multiple languages with `next-intl` and how to add a new one
 - 🧩 [Components](./Components) - How to use the website components
 
