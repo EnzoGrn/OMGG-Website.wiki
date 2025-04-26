@@ -1,4 +1,13 @@
-This guide explains how to create your VM, install essential tools (Node.js, Docker, Nginx), generate SSH keys, and configure everything for your projects.
+> This guide explains how to create your VM, install essential tools (Node.js, Docker, Nginx), generate SSH keys, and configure everything for your projects.
+
+📚 Table of Contents
+- [1. Create Your VM](https://github.com/EnzoGrn/OMGG-Website/wiki/How-to-Set-Up-Your-VM-for-Development/_edit#1-create-your-vm)
+- [2. Install Node.js](https://github.com/EnzoGrn/OMGG-Website/wiki/How-to-Set-Up-Your-VM-for-Development/_edit#2-install-nodejs)
+- [3. Install Docker](https://github.com/EnzoGrn/OMGG-Website/wiki/How-to-Set-Up-Your-VM-for-Development/_edit#3-install-docker)
+- [4. Install Nginx](https://github.com/EnzoGrn/OMGG-Website/wiki/How-to-Set-Up-Your-VM-for-Development/_edit#4-install-nginx)
+- [5. Generate New SSH Keys](https://github.com/EnzoGrn/OMGG-Website/wiki/How-to-Set-Up-Your-VM-for-Development/_edit#5-generate-new-ssh-keys)
+- [6. Configure Project Workflows](https://github.com/EnzoGrn/OMGG-Website/wiki/How-to-Set-Up-Your-VM-for-Development/_edit#6-configure-project-workflows)
+- [Conclusion](https://github.com/EnzoGrn/OMGG-Website/wiki/How-to-Set-Up-Your-VM-for-Development/_edit#conclusion)
 
 ***
 
@@ -97,3 +106,47 @@ It is often used to:
 - Serve web pages.
 - Redirect traffic to internal services (reverse proxy).
 - Improve performance and load balancing.
+
+Install Nginx:
+
+```bash
+sudo apt update
+sudo apt install nginx
+```
+
+Once installed, Nginx can be configured to redirect URLs to your project or host multiple sites on the same VM.
+
+> To set up configurations (sites-available, sites-enabled, etc.), please refer to the [official Nginx documentation](https://nginx.org/en/docs/).
+
+## 5. Generate New SSH Keys
+
+SSH keys are used for **secure authentication** without the need to enter a password each time.
+Generate a new SSH key pair (private + public) for your VM:
+
+```bash
+ssh-keygen -t ed25519 -C "your-company-email@example.com"
+```
+
+- **Private key:** It must stay **private** and be used by your GitHub/SSH client.
+- **Public key:** Can be **shared** and added to GitHub and your VM.
+
+You will be asked where to save the key — usually just press Enter to accept the default path (`~/.ssh/id_ed25519`).
+
+Then, add the public key to your GitHub account to enable Git commands like git clone, git push, etc., without using your password.
+
+Official GitHub guide: [Adding a new SSH key to your GitHub account](https://docs.github.com/en/authentication/connecting-to-github-with-ssh/adding-a-new-ssh-key-to-your-github-account)
+
+## 6. Configure Project Workflows
+
+Depending on your project’s CI/CD workflows, you may need to provide the following SSH information:
+
+| Key | Description |
+|-----|-------------|
+| `SSH_HOST` | The **IP address** of your VM. |
+| `SSH_USER` | The **username** for your VM (usually `ubuntu`). |
+| `SSH_PRIVATE_KEY` | The **private SSH key** generated on your VM for GitHub usage. |
+
+# Conclusion
+
+After completing these steps, your VM will be ready for development, hosting, deployment, and integration with your company’s repositories and CI/CD workflows.
+Take care of your private keys and always follow best security practices!
