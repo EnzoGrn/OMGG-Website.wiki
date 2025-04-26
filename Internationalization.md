@@ -238,6 +238,6 @@ t('Home.title'); // Accesses "Bienvenue sur OMGG"
 ***
 
 <div align="center">
-  <a href="./Normes">⬅️ Normes</a> |
+  <a href="./How-to-Set-Up-Your-VM-for-Development">⬅️ How to Set Up Your VM for Development</a> |
   <a href="./Components">Components ➡️</a>
 </div>
