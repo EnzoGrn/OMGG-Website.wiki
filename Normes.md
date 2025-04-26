@@ -416,7 +416,8 @@ This could be a potential cause of the issue or a technical suggestion for resol
 ## 📋 Additional information  
 - **Project version:** `vX.Y.Z` <!-- Replace with the exact project version concerned. -->  
 - **Platform:** `Windows / macOS / Linux` <!-- Specify the operating system used. -->  
-- **Unity version:** `XXXX.X.XXfX` <!-- Indicate the exact Unity version used. -->  
+- **Node version:** `vXX.X.X` <!-- Indicate the exact Node version used. -->  
+- **NPM version:** `vXX.X.X` <!-- Indicate the exact NPM version used. -->  
 ```
 
 ***
