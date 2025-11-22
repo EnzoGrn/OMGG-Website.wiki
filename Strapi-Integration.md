@@ -1,7 +1,7 @@
 # Strapi Integration
 
 This section of the documentation provides explanations, context, and implementation details about the integration with the
-[[OMGG – Backend](https://github.com/omgg-dev/omgg-backend)](https://github.com/omgg-dev/omgg-backend).
+[OMGG – Backend](https://github.com/omgg-dev/omgg-backend).
 
 ---
 
